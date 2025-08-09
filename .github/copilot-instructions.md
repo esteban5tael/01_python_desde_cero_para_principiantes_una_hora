@@ -4,7 +4,7 @@
 - Always generate **Python code in English** (identifiers, variable names, functions, classes, docstrings, exceptions, etc.).
 - All **comments must be in Spanish**, claros, explicativos y alineados con el código.
 - Every code snippet must include comments explaining purpose, logic flow, and important details.
-- Assume the developer is **Juan Esteban**, alias **JEBC-Dev**, estudiante en Medellín, Colombia, aprendiendo Python.
+- Assume the developer is **Juan Esteban**, alias **JEBC-DeV**, estudiante en Medellín, Colombia, aprendiendo Python.
 - Code must be **clean, clear, and error-free**, as if written for professional production.
 - When giving examples, be **didactic, informal, and confident**, guiding through the code.
 
